@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GymPro - الدايت والسعرات</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <h1>🥗 الدايت والسعرات اليومية</h1>
+        <nav>
+            <a href="index.html">التمارين</a>
+            <a href="exercises.html">مكتبة التمارين</a>
+            <a href="diet.html" class="active">الدايت</a>
+            <a href="progress.html">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>🎯 ضبط الهدف اليومي</h2>
+            <div class="form-grid">
+                <input type="number" id="goalCalories" placeholder="هدف السعرات اليومي (مثلاً 2200)" min="500" />
+                <input type="number" id="goalProtein" placeholder="هدف البروتين اليومي جم (مثلاً 140)" min="20" />
+                <button class="btn-primary full-width" onclick="saveDietGoals()">حفظ الهدف اليومي</button>
+            </div>
+        </section>
+
+        <section class="card stats-grid">
+            <div class="stat-box">
+                <span>السعرات المستهلكة</span>
+                <strong id="totalCalories">0</strong>
+                <small id="caloriesGoalText">الهدف: 2200 سعرة</small>
+            </div>
+            <div class="stat-box">
+                <span>البروتين اليومي</span>
+                <strong id="totalProtein">0</strong>
+                <small id="proteinGoalText">الهدف: 140 جم</small>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>⚡ إضافة سريعة لأكلات شائعة</h2>
+            <div class="quick-meals">
+                <button onclick="addQuickMeal('3 بيض مسلوق', 210, 18)">+ 3 بيض مسلوق (210 سعرة)</button>
+                <button onclick="addQuickMeal('علبة تونة مصفاة', 150, 28)">+ تونة مصفاة (150 سعرة)</button>
+                <button onclick="addQuickMeal('شوفان باللبن (100 جم شوفان)', 440, 16)">+ شوفان باللبن (440
+                    سعرة)</button>
+                <button onclick="addQuickMeal('زبادي يوناني / طبيعي', 110, 10)">+ زبادي (110 سعرة)</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🍽️ تسجيل وجبة مخصصة</h2>
+            <form id="mealForm" class="form-grid">
+                <input type="text" id="mealName" placeholder="اسم الوجبة" required />
+                <input type="number" id="mealCalories" placeholder="السعرات الحرارية" min="0" required />
+                <input type="number" id="mealProtein" placeholder="البروتين (جرام)" min="0" step="0.5" required />
+                <button type="submit" class="btn-primary full-width">+ إضافة الوجبة</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>📝 وجبات اليوم</h2>
+                <button class="btn-danger btn-sm" onclick="clearMeals()">تصفير اليوم</button>
+            </div>
+            <div id="mealList" class="list-container"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

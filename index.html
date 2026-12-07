@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GymPro - التمارين والمؤقت</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <h1>💪 GymPro Tracker</h1>
+        <nav>
+            <a href="index.html" class="active">التمارين</a>
+            <a href="exercises.html">مكتبة التمارين</a>
+            <a href="diet.html">الدايت</a>
+            <a href="progress.html">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card timer-card">
+            <h2>⏱️ مؤقت البلانك والراحة</h2>
+            <div class="timer-display" id="timerDisplay">01:00</div>
+            <div class="timer-presets">
+                <button onclick="setTimer(30)">30 ث</button>
+                <button onclick="setTimer(45)">45 ث (بلانك)</button>
+                <button onclick="setTimer(60)">1 د (بلانك)</button>
+                <button onclick="setTimer(90)">90 ث (راحة)</button>
+            </div>
+            <div class="timer-controls">
+                <button class="btn-primary" onclick="startTimer()">ابدأ</button>
+                <button class="btn-secondary" onclick="pauseTimer()">إيقاف</button>
+                <button class="btn-danger" onclick="resetTimer()">إعادة</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>🏋️ تسجيل تمرين جديد</h2>
+            <form id="workoutForm" class="form-grid">
+                <input type="text" id="exerciseName" placeholder="اسم التمرين (مثلاً: باي بار، ضغط، بلانك)" required />
+                <select id="exerciseMuscle">
+                    <option value="الذراع (باي وتراي)">الذراع (باي وتراي)</option>
+                    <option value="البطن والجذع (كور)">البطن والجذع (كور)</option>
+                    <option value="الصدر والكتف">الصدر والكتف</option>
+                    <option value="الظهر والأرجل">الظهر والأرجل</option>
+                    <option value="كارديو ولياقة">كارديو ولياقة</option>
+                </select>
+                <input type="number" id="exerciseSets" placeholder="المجموعات (Sets)" min="1" required />
+                <input type="number" id="exerciseReps" placeholder="العدات أو الثواني" min="1" required />
+                <input type="number" id="exerciseWeight" placeholder="الوزن كجم (0 للوزن الحر)" min="0" step="0.5"
+                    value="0" />
+                <button type="submit" class="btn-primary full-width">+ حفظ التمرين في السجل</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>📋 سجل التمارين المسجلة</h2>
+                <button class="btn-danger btn-sm" onclick="clearWorkouts()">مسح الكل</button>
+            </div>
+            <div id="workoutList" class="list-container"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GymPro - متابعة التطور والوزن</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <h1>📈 متابعة الوزن والأداء</h1>
+        <nav>
+            <a href="index.html">التمارين</a>
+            <a href="exercises.html">مكتبة التمارين</a>
+            <a href="diet.html">الدايت</a>
+            <a href="progress.html" class="active">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card stats-grid">
+            <div class="stat-box">
+                <span>إجمالي التمارين المسجلة</span>
+                <strong id="totalWorkoutsCount">0</strong>
+                <small>جلسة/تمرين</small>
+            </div>
+            <div class="stat-box">
+                <span>آخر وزن مسجل</span>
+                <strong id="latestWeight">--</strong>
+                <small>كيلوجرام</small>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>⚖️ تسجيل قراءة وزن وملاحظة</h2>
+            <form id="progressForm" class="form-grid">
+                <input type="number" id="bodyWeight" placeholder="الوزن الحالي بالكجم" min="20" max="300" step="0.1"
+                    required />
+                <input type="text" id="progressNote" placeholder="ملاحظة (مثلاً: زيادة وزن في الباي أو تحسن بلانك)"
+                    required />
+                <button type="submit" class="btn-primary full-width">+ حفظ القراءة</button>
+            </form>
+        </section>
+
+        <section class="card">
+            <div class="card-header">
+                <h2>🗂️ سجل الأوزان والملاحظات</h2>
+                <button class="btn-danger btn-sm" onclick="clearProgress()">مسح السجل</button>
+            </div>
+            <div id="progressList" class="list-container"></div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

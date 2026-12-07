@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GymPro - مكتبة التمارين المصورة</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <h1>📚 مكتبة التمارين بالصور</h1>
+        <nav>
+            <a href="index.html">التمارين</a>
+            <a href="exercises.html" class="active">مكتبة التمارين</a>
+            <a href="diet.html">الدايت</a>
+            <a href="progress.html">التطور</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2>🎯 تصفية حسب المجموعة العضلية</h2>
+            <div class="filter-bar">
+                <button class="btn-primary btn-sm" onclick="filterExercises('الكل')">الكل</button>
+                <button class="btn-sm" onclick="filterExercises('الذراع (باي وتراي)')">باي وتراي</button>
+                <button class="btn-sm" onclick="filterExercises('البطن والجذع (كور)')">بطن وبلانك</button>
+                <button class="btn-sm" onclick="filterExercises('الصدر والكتف)">صدر وكتف</button>
+                <button class="btn-sm" onclick="filterExercises('كارديو ولياقة)">كارديو</button>
+            </div>
+        </section>
+
+        <section id="exerciseCatalog" class="catalog-grid"></section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

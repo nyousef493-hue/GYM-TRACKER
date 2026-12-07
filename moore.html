@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قانون مور وتطور المعالجات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar" aria-label="التنقل الرئيسي">
+            <a href="index.html" class="logo">⚡ الطاقة<span>والرقائق</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح قائمة التنقل" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="moore.html" class="active">قانون مور</a></li>
+                <li><a href="energy.html">طاقة الخوادم</a></li>
+                <li><a href="cooling.html">التبريد والكثافة</a></li>
+                <li><a href="ai-load.html">أحمال الذكاء الاصطناعي</a></li>
+                <li><a href="future.html">الحوسبة الخضراء</a></li>
+                <li><a href="contact.html">الحاسبة والتواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <span class="page-badge">المحور الأول — أشباه الموصلات</span>
+            <h1>قانون مور وتاريخ تطور المعالجات</h1>
+            <p>كيف بدأ قانون مور كرؤية هندسية واقتصادية لتصنيع الدوائر المتكاملة، وما الذي تغير مع وصول الترانزستورات
+                إلى أبعاد نانومترية دقيقة.</p>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">مفهوم قانون مور وجذوره</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>النشأة والتطور</h3>
+                    <p>في عام 1965، صاغ جوردون مور ملاحظته حول النمو السريع لعدد المكونات في الدوائر المتكاملة، ثم تحولت
+                        هذه الملاحظة عبر العقود إلى مرجع صناعي يربط بين تصغير الأبعاد الهندسية وزيادة القدرة الحسابية.
+                    </p>
+                    <p>على مدى عقود، سمح تصغير الترانزستورات بدمج وحدات حسابية أكثر داخل مساحة شبه ثابتة، مما دعم ظهور
+                        الحواسيب الشخصية ثم الهواتف الذكية ثم الخوادم السحابية.</p>
+                </div>
+                <div class="card">
+                    <h3>الجانب الاقتصادي والهندسي</h3>
+                    <p>لم يكن قانون مور يعتمد على خطوة واحدة، بل على منظومة كاملة تشمل الليثوغرافيا الضوئية، وتنقية
+                        السيليكون، وتصميم الدوائر، واختبار الرقائق بدقة عالية.</p>
+                    <p>ومع ارتفاع تكلفة المصانع المتقدمة وتعقيد طبقات التصنيع، أصبح الحفاظ على وتيرة النمو يتطلب
+                        ابتكارات معمارية وتغليفاً متطوراً وليس مجرد تصغير مستوٍ.</p>
+                </div>
+            </div>
+
+            <div class="callout">
+                <div class="callout-title">ملاحظة علمية مهمة</div>
+                <p>قانون مور هو قاعدة تجريبية مرتبطة بالهندسة والاقتصاد والتصنيع وليس قانوناً طبيعياً لا يقبل التغير؛
+                    ولذلك تتباين التقديرات حول سرعته في المراحل المتقدمة.</p>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">محاكي النمو الأسي للترانزستورات</h2>
+            <p class="section-subtitle">حرّك المؤشر الزمني بين عامي 1971 و2025 لمشاهدة أثر المضاعفات المتكررة بدءاً من
+                2,300 ترانزستور.</p>
+
+            <div class="card">
+                <div class="form-group">
+                    <label for="year-slider">السنة المختارة: <span id="year-display"
+                            class="metric-value">1971</span></label>
+                    <input type="range" id="year-slider" min="1971" max="2025" value="1971" step="1">
+                    <span class="form-hint">يتم حساب تقدير تقريبي بناءً على مضاعفة واحدة كل سنتين من نقطة البداية عام
+                        1971.</span>
+                </div>
+
+                <div class="result-grid">
+                    <div class="result-item">
+                        <span>العدد التقديري للترانزستورات</span>
+                        <strong id="transistor-display">2,300</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>عدد مرات المضاعفة التقريبية</span>
+                        <strong id="doublings-display">0.0</strong>
+                    </div>
+                    <div class="result-item">
+                        <span>المرحلة الهندسية</span>
+                        <strong id="node-note-display" style="font-size: 0.98rem; color: var(--primary-hover);">بداية
+                            المسار</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">محطات مختارة في تطور المعالجات</h2>
+            <p class="section-subtitle">استخدم أزرار التصفية لمقارنة أمثلة عبر فئات الحوسبة المختلفة.</p>
+
+            <div class="table-controls">
+                <button type="button" class="filter-btn active" data-filter="all">عرض الكل</button>
+                <button type="button" class="filter-btn" data-filter="desktop">معالجات عامة وحواسيب</button>
+                <button type="button" class="filter-btn" data-filter="ai">مسرعات وذكاء اصطناعي</button>
+            </div>
+
+            <div class="table-container">
+                <table id="processors-table">
+                    <thead>
+                        <tr>
+                            <th>السنة</th>
+                            <th>اسم المعالج / الشريحة</th>
+                            <th>الفئة</th>
+                            <th>عدد الترانزستورات التقريبي</th>
+                            <th>أبرز سمة</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr data-category="desktop">
+                            <td>1971</td>
+                            <td><strong>Intel 4004</strong></td>
+                            <td><span class="badge badge-blue">حواسيب</span></td>
+                            <td>~2,300</td>
+                            <td>من أوائل المعالجات الدقيقة التجارية أحادية الشريحة</td>
+                        </tr>
+                        <tr data-category="desktop">
+                            <td>1989</td>
+                            <td><strong>Intel 80486</strong></td>
+                            <td><span class="badge badge-blue">حواسيب</span></td>
+                            <td>~1.18 مليون</td>
+                            <td>دمج وحدة الفاصلة العائمة والذاكرة المخبئية على الشريحة</td>
+                        </tr>
+                        <tr data-category="desktop">
+                            <td>2000</td>
+                            <td><strong>Pentium 4</strong></td>
+                            <td><span class="badge badge-blue">حواسيب</span></td>
+                            <td>~42 مليون</td>
+                            <td>ارتفاع الترددات ووضوح تحديات القدرة والحرارة</td>
+                        </tr>
+                        <tr data-category="desktop">
+                            <td>2014</td>
+                            <td><strong>Core i7 (Haswell)</strong></td>
+                            <td><span class="badge badge-blue">حواسيب</span></td>
+                            <td>~1.4 مليار</td>
+                            <td>تحسين كفاءة الطاقة ودعم أوامر متجهة متقدمة</td>
+                        </tr>
+                        <tr data-category="ai">
+                            <td>2022</td>
+                            <td><strong>NVIDIA H100</strong></td>
+                            <td><span class="badge badge-green">ذكاء اصطناعي</span></td>
+                            <td>~80 مليار</td>
+                            <td>تصميم مخصص لتسريع أحمال التدريب والاستدلال للذكاء الاصطناعي</td>
+                        </tr>
+                        <tr data-category="ai">
+                            <td>2024</td>
+                            <td><strong>NVIDIA Blackwell (B200)</strong></td>
+                            <td><span class="badge badge-green">ذكاء اصطناعي</span></td>
+                            <td>أكثر من 200 مليار (شريحتان متكاملتان)</td>
+                            <td>رفع كثافة الحوسبة للنماذج الضخمة مع تركيز على كفاءة الطاقة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">العوامل الفيزيائية التي أبطأت الوتيرة التقليدية</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>التسرب الكهربائي</h3>
+                    <p>عندما تصبح طبقات العزل والبوابتين رقيقة جداً على المستوى النانومتري، يزداد تسرب التيار حتى في
+                        حالة السكون، مما يرفع القدرة الساكنة والحرارة.</p>
+                </div>
+                <div class="card">
+                    <h3>الكثافة الحرارية</h3>
+                    <p>تجميع مليارات الترانزستورات في مساحة صغيرة يرفع كثافة القدرة لكل سنتيمتر مربع، مما يفرض قيوداً
+                        حرارية على التردد والتشغيل المتواصل.</p>
+                </div>
+                <div class="card">
+                    <h3>تأخر الإشارات والربط البيني</h3>
+                    <p>تصبح الأسلاك الدقيقة داخل الشريحة وبين الشرائح مصدراً للتأخير واستهلاك الطاقة، مما دفع نحو
+                        معماريات الشرائح الصغيرة المترابطة (Chiplets).</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="moore.html">قانون مور</a>
+                <a href="energy.html">طاقة الخوادم</a>
+                <a href="cooling.html">التبريد والكثافة</a>
+                <a href="ai-load.html">أحمال الذكاء الاصطناعي</a>
+                <a href="future.html">الحوسبة الخضراء</a>
+                <a href="contact.html">الحاسبة والتواصل</a>
+            </div>
+            <p class="footer-copy">مشروع مدرسي — قانون مور وطاقة الخوادم © 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

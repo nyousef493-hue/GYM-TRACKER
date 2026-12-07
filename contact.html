@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التبريد والكثافة الحرارية في الخوادم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar" aria-label="التنقل الرئيسي">
+            <a href="index.html" class="logo">⚡ الطاقة<span>والرقائق</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح قائمة التنقل" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="moore.html">قانون مور</a></li>
+                <li><a href="energy.html">طاقة الخوادم</a></li>
+                <li><a href="cooling.html" class="active">التبريد والكثافة</a></li>
+                <li><a href="ai-load.html">أحمال الذكاء الاصطناعي</a></li>
+                <li><a href="future.html">الحوسبة الخضراء</a></li>
+                <li><a href="contact.html">الحاسبة والتواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <span class="page-badge">المحور الثالث — إدارة الحرارة والكثافة</span>
+            <h1>التبريد والكثافة الحرارية في مراكز البيانات</h1>
+            <p>لماذا أصبحت الحرارة المحدد العملي الأول في كثافة الخوادم، وكيف تختلف أساليب التبريد الهوائي والسائل في
+                التعامل مع الأحمال الحديثة.</p>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">لماذا ترتفع الكثافة الحرارية؟</h2>
+            <p class="section-subtitle">مع زيادة القدرة الكهربائية داخل كل رف (Rack)، تصبح إزالة الحرارة بسرعة وكفاءة
+                شرطاً أساسياً لاستقرار التشغيل.</p>
+
+            <div class="grid-2">
+                <div class="card">
+                    <h3>من رفوف خفيفة إلى رفوف عالية الكثافة</h3>
+                    <p>في بيئات الخوادم التقليدية، كانت قدرة الرف الواحد غالباً ضمن نطاق بضعة كيلوواطات يسهل تبريدها
+                        بتيارات الهواء المنظمة.</p>
+                    <p>أما مع التوسع في الخوادم المخصصة للحوسبة الثقيلة والذكاء الاصطناعي، فقد ارتفعت قدرة الرف الواحد
+                        في كثير من المنشآت إلى عشرات الكيلوواطات.</p>
+                </div>
+                <div class="card">
+                    <h3>أثر الحرارة على الأداء والموثوقية</h3>
+                    <p>ارتفاع حرارة المكونات الإلكترونية يسرّع إجهاد المواد، ويرفع احتمالية الأعطال المبكرة، وقد يدفع
+                        المعالجات إلى خفض التردد لحماية نفسها وهو ما يقلل الأداء.</p>
+                    <p>كما أن الاعتماد المفرط على المراوح وتكييف الهواء يستهلك طاقة إضافية ويرفع مستوى الضوضاء داخل
+                        القاعة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">أساليب التبريد الرئيسية</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>التبريد الهوائي (Air Cooling)</h3>
+                    <p>يعتمد على توجيه الهواء البارد عبر الممرات والمراوح لسحب الحرارة من الخوادم. يعد شائعاً وسهل
+                        الصيانة، لكن سعته الحرارية محدودة مقارنة بالسوائل.</p>
+                </div>
+                <div class="card">
+                    <h3>التبريد السائل المباشر (Direct-to-Chip)</h3>
+                    <p>يوصل سائل التبريد عبر ألواح تبريد مثبته فوق المعالجات والوحدات الأعلى حرارة، مما ينقل الحرارة
+                        بكفاءة أعلى من الهواء.</p>
+                </div>
+                <div class="card">
+                    <h3>تبريد الغمر السائل (Immersion Cooling)</h3>
+                    <p>يُغمر العتاد داخل سائل عازل كهربائياً يمتص الحرارة مباشرة من الأسطح الساخنة، ويساعد على تقليل
+                        الاعتماد على المراوح الضخمة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">محاكي مقارنة التبريد والقدرة</h2>
+            <p class="section-subtitle">اختر أسلوب التبريد وأدخل قدرة الرف أو المجموعة بالكيلوواط لمشاهدة التقدير
+                التوضيحي.</p>
+
+            <div class="card">
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label for="cooling-method">أسلوب التبريد:</label>
+                        <select id="cooling-method">
+                            <option value="air">التبريد الهوائي التقليدي</option>
+                            <option value="liquid" selected>التبريد السائل المباشر (DLC)</option>
+                            <option value="immersion">تبريد الغمر السائل (Immersion)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rack-power-kw">قدرة الأحمال (كيلوواط):</label>
+                        <input type="number" id="rack-power-kw" value="40" min="1" max="500">
+                    </div>
+                </div>
+
+                <div id="cooling-result" class="result-box"></div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">مقارنة عملية بين أساليب التبريد</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>الأسلوب</th>
+                            <th>ملاءمة الكثافة العالية</th>
+                            <th>التعقيد التشغيلي</th>
+                            <th>ملاحظة رئيسية</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>التبريد الهوائي</strong></td>
+                            <td><span class="badge badge-amber">محدودة</span></td>
+                            <td>منخفض نسبياً</td>
+                            <td>يحتاج إلى عزل جيد لتدفق الهواء لتقليل الخلط الحراري</td>
+                        </tr>
+                        <tr>
+                            <td><strong>التبريد السائل المباشر</strong></td>
+                            <td><span class="badge badge-green">مرتفعة</span></td>
+                            <td>متوسط</td>
+                            <td>يجمع غالباً بين تبريد سائل للرقائق وهواء لبقية المكونات</td>
+                        </tr>
+                        <tr>
+                            <td><strong>تبريد الغمر السائل</strong></td>
+                            <td><span class="badge badge-green">مرتفعة جداً</span></td>
+                            <td>مرتفع</td>
+                            <td>يتطلب توافق السوائل والمواد وصيانة متخصصة للأحواض</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="moore.html">قانون مور</a>
+                <a href="energy.html">طاقة الخوادم</a>
+                <a href="cooling.html">التبريد والكثافة</a>
+                <a href="ai-load.html">أحمال الذكاء الاصطناعي</a>
+                <a href="future.html">الحوسبة الخضراء</a>
+                <a href="contact.html">الحاسبة والتواصل</a>
+            </div>
+            <p class="footer-copy">مشروع مدرسي — قانون مور وطاقة الخوادم © 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

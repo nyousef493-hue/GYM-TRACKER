@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>استهلاك الطاقة في الخوادم ومراكز البيانات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar" aria-label="التنقل الرئيسي">
+            <a href="index.html" class="logo">⚡ الطاقة<span>والرقائق</span></a>
+            <button class="menu-toggle" id="menu-toggle" aria-label="فتح قائمة التنقل" aria-expanded="false">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="moore.html">قانون مور</a></li>
+                <li><a href="energy.html" class="active">طاقة الخوادم</a></li>
+                <li><a href="cooling.html">التبريد والكثافة</a></li>
+                <li><a href="ai-load.html">أحمال الذكاء الاصطناعي</a></li>
+                <li><a href="future.html">الحوسبة الخضراء</a></li>
+                <li><a href="contact.html">الحاسبة والتواصل</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <span class="page-badge">المحور الثاني — البنية التحتية الكهربائية</span>
+            <h1>استهلاك الطاقة في الخوادم ومراكز البيانات</h1>
+            <p>فهم كيفية توزيع الكهرباء داخل مراكز البيانات، ودور مؤشر PUE في قياس الكفاءة، وتأثير التشغيل المستمر على
+                التكلفة والشبكات.</p>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">توزيع استهلاك الطاقة داخل مركز البيانات</h2>
+            <p class="section-subtitle">تختلف النسب الفعلية من منشأة لأخرى حسب المناخ والتصميم، ولكن النموذج التالي يوضح
+                التوزيع المعتاد في مراكز البيانات.</p>
+
+            <div class="card">
+                <div class="metric-row">
+                    <div class="metric-header">
+                        <span>معدات الحوسبة والتخزين والشبكات (IT Equipment)</span>
+                        <span class="metric-value">50%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 50%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-row">
+                    <div class="metric-header">
+                        <span>أنظمة التبريد وإدارة المناخ (Cooling Infrastructure)</span>
+                        <span class="metric-value">35%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 35%;"></div>
+                    </div>
+                </div>
+
+                <div class="metric-row">
+                    <div class="metric-header">
+                        <span>تحويل الطاقة والبطاريات الاحتياطية والإنارة (Power & UPS)</span>
+                        <span class="metric-value">15%</span>
+                    </div>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 15%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">مؤشر فعالية استخدام الطاقة (PUE)</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>تعريف المؤشر ومعادلته</h3>
+                    <p>يقيس مؤشر PUE كفاءة استخدام الكهرباء في مركز البيانات عبر مقارنة إجمالي الطاقة الداخلة للمنشأة
+                        بالطاقة المخصصة لأجهزة الحوسبة فقط.</p>
+                    <div class="formula-box">
+                        PUE = إجمالي طاقة المنشأة ÷ طاقة أجهزة الخوادم
+                    </div>
+                    <p>كلما اقتربت القيمة من 1.0، دل ذلك على أن نسبة أكبر من الكهرباء تذهب مباشرة إلى العمل الحسابي
+                        بدلاً من الفقد الحراري أو التحويل.</p>
+                </div>
+
+                <div class="card">
+                    <h3>قراءة قيم المؤشر عملياً</h3>
+                    <ul class="feature-list">
+                        <li><strong>قيمة 1.0:</strong> تمثل الكفاءة النظرية المثالية حيث لا توجد طاقة إضافية للتبريد أو
+                            التحويل.</li>
+                        <li><strong>قيمة 1.1 إلى 1.25:</strong> تشير إلى مراكز بيانات متقدمة تعتمد على تصميمات حديثة
+                            وتحكم حراري دقيق.</li>
+                        <li><strong>قيمة 1.5 فأكثر:</strong> شائعة في مراكز البيانات التقليدية أو المنشآت ذات الأحمال
+                            غير المتجانسة.</li>
+                        <li><strong>تنبيه مهم:</strong> تحسن PUE لا يعني انخفاض الاستهلاك الكلي إذا تضاعفت قدرة الخوادم
+                            نفسها.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">عوامل ترفع استهلاك الخوادم</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>التشغيل على مدار الساعة</h3>
+                    <p>تعمل الخوادم الأساسية والخدمات السحابية طوال العام دون توقف، مما يجعل حتى الفروق الصغيرة في
+                        القدرة ذات أثر كبير عند ضربها في 8,760 ساعة سنوياً.</p>
+                </div>
+                <div class="card">
+                    <h3>فقدان التحويل الكهربائي</h3>
+                    <p>تمر الكهرباء عبر محولات ومزودات طاقة لا تمنع الطاقة الاحتياطية (UPS)، وكل مرحلة تحويل تفقد جزءاً
+                        يسيراً من الطاقة على هيئة حرارة.</p>
+                </div>
+                <div class="card">
+                    <h3>ضعف استغلال الموارد</h3>
+                    <p>ترك خوادم قديمة أو منخفضة الاستغلال قيد التشغيل يرفع تكلفة الطاقة لكل وحدة عمل مقارنة بدمج
+                        الأحمال على خوادم أحدث وأكثر كفاءة.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block">
+            <h2 class="section-title">مقارنة سريعة بين أنماط المراكز</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>النوع</th>
+                            <th>نطاق PUE المعتاد</th>
+                            <th>خصائص التبريد</th>
+                            <th>أبرز التحديات</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>مركز بيانات تقليدي</strong></td>
+                            <td>1.60 - 2.10</td>
+                            <td>تبريد هوائي تقليدي ومسارات هواء أقل إحكاماً</td>
+                            <td>ارتفاع نسبة الفقد الطاقي وصعوبة استيعاب الرفوف عالية القدرة</td>
+                        </tr>
+                        <tr>
+                            <td><strong>مركز بيانات حديث</strong></td>
+                            <td>1.15 - 1.35</td>
+                            <td>عزل الممرات الساخنة والباردة وتحكم ذكي بالهواء أو السوائل</td>
+                            <td>تكلفة رأسمالية أولية أعلى ومتطلبات تشغيل دقيقة</td>
+                        </tr>
+                        <tr>
+                            <td><strong>منشآت الحوسبة عالية الكثافة</strong></td>
+                            <td>1.10 - 1.25</td>
+                            <td>تبريد سائل مباشر أو غمر سائل للرفوف الكثيفة</td>
+                            <td>تخطيط التغذية الكهربائية وتبريد السوائل وتدريب فرق الصيانة</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-links">
+                <a href="index.html">الرئيسية</a>
+                <a href="moore.html">قانون مور</a>
+                <a href="energy.html">طاقة الخوادم</a>
+                <a href="cooling.html">التبريد والكثافة</a>
+                <a href="ai-load.html">أحمال الذكاء الاصطناعي</a>
+                <a href="future.html">الحوسبة الخضراء</a>
+                <a href="contact.html">الحاسبة والتواصل</a>
+            </div>
+            <p class="footer-copy">مشروع مدرسي — قانون مور وطاقة الخوادم © 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
